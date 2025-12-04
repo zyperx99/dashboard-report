@@ -1,0 +1,33 @@
+// resources/sass/app.scss
+// Import Bootstrap SCSS (works for v4 and v5)
+@import "~bootstrap/scss/bootstrap";
+
+// Your custom styles:
+body {
+  background: #f8f9fa;
+}
+
+/* Prevent huge pagination SVG icons — safe, specific override */
+nav[aria-label="Pagination Navigation"] svg,
+.card-footer svg,
+.pagination svg {
+  width: 1rem !important;
+  height: 1rem !important;
+  max-width: 1rem !important;
+  max-height: 1rem !important;
+  transform: none !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+}
+
+/* Ensure the pagination button container stays normal-sized */
+nav[aria-label="Pagination Navigation"] .relative.inline-flex,
+nav[aria-label="Pagination Navigation"] .inline-flex {
+  width: auto !important;
+  height: auto !important;
+  padding: .375rem .75rem !important;
+  line-height: 1 !important;
+  font-size: .875rem !important;
+}
+
+
