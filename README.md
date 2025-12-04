@@ -37,4 +37,4 @@ The project includes factories and a seeder which will create:
 You can adjust factory counts in database/seeders/DatabaseSeeder.php.
 
 To reseed:
-php artisan migrate:fresh --seed
+php artisan migrate:fresh --seed"# dashboard-report" 
